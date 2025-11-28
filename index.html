@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handmade Accessories Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1> ذكــــــرىٰ </h1>
+        <p class="tagline">صُنع بحب وإتقان | كل قطعة فريدة من نوعها</p>
+    </header>
+
+    <div class="container">
+        <div class="about-section">
+            <h2 class="section-title">عن المتجر</h2>
+            <p>نحن متخصصون في صناعة الإكسسوارات الفريدة يدويًا بأعلى جودة. كل قطعة مصممة بعناية فائقة لتعكس ذوقك الخاص وتضيف لمسة من الأناقة والتميز.</p>
+        </div>
+
+        <h2 class="section-title">معرض الأعمال</h2>
+        
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="images/WhatsApp Image 2025-11-28 at 21.11.45_b4f96f7d.jpg" alt="أقراط">
+                <div class="item-info">
+                    <h3 class="item-title">سلاسل بحروف نحاس </h3>
+                    <p class="item-description">تصاميم عصرية مصنوعة بدقة عالية</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/WhatsApp Image 2025-11-28 at 21.11.45_9bc2097a.jpg" alt="أساور">
+                <div class="item-info">
+                    <h3 class="item-title">أساور مميزة</h3>
+                    <p class="item-description">أساور يدوية بألوان وتصاميم متنوعة</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/WhatsApp Image 2025-11-28 at 21.11.45_b52f954b.jpg" alt="قلادات">
+                <div class="item-info">
+                    <h3 class="item-title">قلادات فاخرة</h3>
+                    <p class="item-description">قلادات أنيقة لكل المناسبات</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/WhatsApp Image 2025-11-28 at 21.11.45_993af7e7.jpg" alt="خواتم">
+                <div class="item-info">
+                    <h3 class="item-title">خواتم مصممة</h3>
+                    <p class="item-description">خواتم فريدة من نوعها</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/WhatsApp Image 2025-11-28 at 21.11.45_0027ad4e.jpg" alt="إكسسوارات شعر">
+                <div class="item-info">
+                    <h3 class="item-title"> سلاسل راقيه</h3>
+                    <p class="item-description">قطع مميزة </p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/WhatsApp Image 2025-11-28 at 21.11.44_bf7d17aa.jpg" alt="بروشات">
+                <div class="item-info">
+                    <h3 class="item-title">خواتم نحاس </h3>
+                    <p class="item-description">لمسة أناقة على ملابسك</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="social-links">
+            <h2>تابعينا على السوشيال ميديا</h2>
+            <div class="social-buttons">
+                <a href="https://www.facebook.com/share/1GQgcRTd41/" class="social-btn">
+                    📘 Facebook
+                </a>
+                <a href="https://www.instagram.com/zekraa_55?igsh=OGVycDNtMGt1NnRh" class="social-btn">
+                    📷 Instagram
+                </a>
+                <a href="#" class="social-btn">
+                    💬 WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Designed & Developed by Omnia Ehab| © 2025 All Rights Reserved</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', function() {
+                this.style.animation = 'pulse 0.5s ease';
+                setTimeout(() => {
+                    this.style.animation = '';
+                }, 500);
+            });
+        });
+
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes pulse {
+                0%, 100% { transform: scale(1); }
+                50% { transform: scale(1.05); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
